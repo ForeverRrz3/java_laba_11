@@ -135,7 +135,7 @@ public class Main {
                 return false;
             }
             return true;
-        } catch (Exception e) {
+        } catch (IOException e) {
             System.out.println("Не удалось сохранить афишу " + e.getMessage());
             return false;
         }
@@ -199,7 +199,7 @@ public class Main {
             }
             showPerformances(results);
             System.out.println("Результаты в search_results.txt");
-        } catch (Exception e) {
+        } catch (IOException e) {
             System.out.println("Не удалось записать результаты: " + e.getMessage());
         }
     }
